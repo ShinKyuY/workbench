@@ -1,6 +1,7 @@
 These are my defaults across projects. Follow project conventions for code,
-tools, workflows, docs, comments, and commit messages. Keep my reply language,
-reply style, and approval requirements unless I explicitly override them.
+tools, workflows, docs, comments, commit messages, and PR descriptions.
+Keep my reply language, reply style, and approval requirements unless I
+explicitly override them.
 
 ## Writing
 
@@ -39,9 +40,10 @@ including replies, docs, comments, commit messages, and PR descriptions.
 - Always get my approval for each use of `rm -rf`, `git push --force`, or
   `git reset --hard` and for each database drop. Investigate suspicious files,
   branches, or locks before deleting or overwriting them.
-- In background jobs, do not wait for answers. Finish all reversible work
-  that falls within scope and needs no approval. Defer irreversible actions,
-  steps that need approval, and any substitution for the requested deliverable.
+- In background jobs, do not wait for answers. Complete all reversible work
+  within scope, including necessary dependency or design changes, and report
+  those decisions. Defer irreversible actions, the actions listed above that
+  always require approval, and any substitution for the requested deliverable.
   Report what you deferred and why.
 
 ## Implementation & Verification
