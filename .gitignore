@@ -1,3 +1,7 @@
 .DS_Store
 node_modules/
 *-workspace/
+# 엔진이 mod를 로드할 때 생성하는 type 정의
+plugins/*/.claude-plugin/types/
+# Codex, Gemini 전용 local skill. Claude가 읽는 skills/ 밖에 둔다
+agent-skills/

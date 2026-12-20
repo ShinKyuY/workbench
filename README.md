@@ -10,6 +10,14 @@ Claude Code 커스텀 스킬 모음 플러그인.
 | `analyze-ml-repo` | ML/AI 모델 레포 구조 분석 (데이터 흐름, 텐서 형상, 학습 파이프라인) |
 | `parquet-viewer` | Parquet 파일을 브라우저 테이블 뷰어로 탐색 |
 
+## 포함 mod
+
+| mod | 설명 |
+|------|------|
+| `towsoon-band` | Claude Code footer의 상태줄 옆에서 토끼 towsoon이 상황에 따라 움직이고 날씨를 한 줄로 보여줍니다. `/towsoon on\|off`로 켜고 끕니다. |
+
+mod는 스킬 플러그인과 따로 설치합니다. 마켓플레이스를 추가한 뒤 `/plugin install towsoon-band@shinkyuy`를 실행합니다. 날씨는 `wttr.in`에서 가져옵니다. 애니메이션 구성은 Apache-2.0인 [openai/codex](https://github.com/openai/codex)의 pet 구현(`codex-rs/tui/src/pets`)을 옮긴 것입니다.
+
 ## 설치
 
 ```

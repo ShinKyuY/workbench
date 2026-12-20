@@ -10,6 +10,11 @@
       "name": "workbench",
       "source": "./",
       "description": "개발 도구 모음: handoff, analyze-ml-repo, parquet-viewer"
+    },
+    {
+      "name": "towsoon-band",
+      "source": "./plugins/towsoon-band",
+      "description": "Claude Code footer에서 토끼 펫 towsoon이 상황에 따라 움직이는 mod"
     }
   ]
 }

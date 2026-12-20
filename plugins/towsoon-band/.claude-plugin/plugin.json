@@ -1,0 +1,13 @@
+{
+  "name": "towsoon-band",
+  "version": "0.1.0",
+  "description": "상태줄 옆 footer에서 토끼 towsoon이 Codex 펫처럼 상황별로 움직임",
+  "userConfig": {
+    "enabled": {
+      "type": "boolean",
+      "title": "Show towsoon",
+      "description": "Draw the towsoon pet and the weather line in the footer. /towsoon on|off sets this too.",
+      "default": true
+    }
+  }
+}
